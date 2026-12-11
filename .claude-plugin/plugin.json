@@ -1,0 +1,9 @@
+{
+  "name": "never-guess-starter",
+  "version": "1.0.0",
+  "description": "Client-work starter for Claude Code: PDF tables to Excel with checks and an SEO / AI-crawler quick audit. Uncertain values are flagged, never guessed.",
+  "author": { "name": "Shortloop Studio", "email": "shortloopstudio.ks@gmail.com" },
+  "homepage": "https://shortloop-studio-demos.netlify.app/claude-studio-kit/",
+  "license": "MIT",
+  "keywords": ["client-work", "pdf", "excel", "seo", "geo", "audit"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "shortloop-studio",
+  "owner": { "name": "Shortloop Studio", "email": "shortloopstudio.ks@gmail.com" },
+  "plugins": [
+    { "name": "never-guess-starter", "source": "./", "description": "PDF tables to Excel with checks and an SEO / AI-crawler quick audit. Uncertain values are flagged, never guessed." }
+  ]
+}
